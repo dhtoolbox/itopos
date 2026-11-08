@@ -357,11 +357,6 @@ input[type="search"]:placeholder-shown + .clear-search-btn {
     cursor: default;
 }
 
-.site-utility--sponsor.site-utility--disabled {
-    color: var(--color-brand-lighter);
-    opacity: 0.62;
-}
-
 .site-utility__heart {
     color: var(--color-brand);
     font-size: 1.15rem;
